@@ -1,0 +1,534 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>FanSign AI | Create Your Fan Placard</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Permanent+Marker&display=swap"
+        rel="stylesheet"
+    >
+
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    >
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+
+    <div class="logo">
+        <div class="logo-icon">
+            <i class="fa-solid fa-heart"></i>
+        </div>
+
+        <div>
+            <h2>FanSign <span>AI</span></h2>
+            <p>Turn fandom into a placard</p>
+        </div>
+    </div>
+
+    <div class="nav-links">
+        <a href="#create">Create</a>
+        <a href="#how">How It Works</a>
+    </div>
+
+</nav>
+
+
+<!-- HERO -->
+<section class="hero">
+
+    <div class="hero-content">
+
+        <div class="badge">
+            <i class="fa-solid fa-wand-magic-sparkles"></i>
+            AI FAN PLACARD CREATOR
+        </div>
+
+        <h1>
+            Turn your <span>fandom</span><br>
+            into a sign.
+        </h1>
+
+        <p>
+            Create eye-catching fan placards for stadiums,
+            concerts, events and fan meetings.
+        </p>
+
+        <div class="hero-tags">
+            <span>🏏 Players</span>
+            <span>🎤 Singers</span>
+            <span>🎬 Actors</span>
+            <span>⭐ Celebrities</span>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- CREATE SECTION -->
+<main id="create" class="creator-container">
+
+    <div class="section-heading">
+
+        <div>
+            <span class="small-title">STEP INTO THE CREATOR</span>
+
+            <h2>
+                Who is your placard
+                <span>for?</span>
+            </h2>
+
+            <p>
+                Tell us who you're supporting and upload their photos.
+            </p>
+        </div>
+
+        <div class="step-number">
+            01
+        </div>
+
+    </div>
+
+
+    <!-- PERSON -->
+    <div class="creator-card">
+
+        <div class="step-label">
+            <div class="number">1</div>
+
+            <div>
+                <h3>Choose your person</h3>
+                <p>Player, singer, actor or celebrity</p>
+            </div>
+        </div>
+
+
+        <div class="input-wrapper">
+
+            <i class="fa-solid fa-user"></i>
+
+            <input
+                type="text"
+                id="personName"
+                placeholder="e.g. MS Dhoni, Virat Kohli, Arijit Singh..."
+                autocomplete="off"
+            >
+
+        </div>
+
+
+        <div class="suggestions">
+
+            <span>Try:</span>
+
+            <button class="person-suggestion" data-person="MS Dhoni">
+                🏏 MS Dhoni
+            </button>
+
+            <button class="person-suggestion" data-person="Virat Kohli">
+                🏏 Virat Kohli
+            </button>
+
+            <button class="person-suggestion" data-person="Arijit Singh">
+                🎤 Arijit Singh
+            </button>
+
+            <button class="person-suggestion" data-person="Allu Arjun">
+                🎬 Allu Arjun
+            </button>
+
+        </div>
+
+    </div>
+
+
+    <!-- IMAGE UPLOAD -->
+    <div class="creator-card">
+
+        <div class="step-label">
+
+            <div class="number">2</div>
+
+            <div>
+                <h3>Upload their photos</h3>
+
+                <p>
+                    Add multiple photos for a better placard
+                </p>
+            </div>
+
+        </div>
+
+
+        <div
+            class="upload-area"
+            id="uploadArea"
+        >
+
+            <input
+                type="file"
+                id="imageInput"
+                accept="image/png,image/jpeg,image/webp"
+                multiple
+                hidden
+            >
+
+            <div class="upload-icon">
+                <i class="fa-solid fa-images"></i>
+            </div>
+
+            <h3>
+                Drop your photos here
+            </h3>
+
+            <p>
+                or choose multiple images from your device
+            </p>
+
+            <button
+                type="button"
+                class="choose-button"
+                id="chooseButton"
+            >
+                <i class="fa-solid fa-plus"></i>
+                Add Photos
+            </button>
+
+            <small>
+                JPG, PNG or WEBP • Multiple images supported
+            </small>
+
+        </div>
+
+
+        <!-- IMAGE PREVIEW -->
+        <div
+            id="imagePreview"
+            class="image-preview"
+        ></div>
+
+
+        <div
+            id="imageCount"
+            class="image-count"
+        >
+            0 photos selected
+        </div>
+
+    </div>
+
+
+    <!-- STYLE -->
+    <div class="creator-card">
+
+        <div class="step-label">
+
+            <div class="number">3</div>
+
+            <div>
+                <h3>Choose your placard vibe</h3>
+
+                <p>
+                    What feeling should your sign have?
+                </p>
+            </div>
+
+        </div>
+
+
+        <div class="style-grid">
+
+            <button
+                class="style-card active"
+                data-style="stadium"
+            >
+
+                <div class="style-icon">
+                    🏟️
+                </div>
+
+                <div>
+                    <h4>Stadium Hype</h4>
+                    <p>Bold & energetic</p>
+                </div>
+
+            </button>
+
+
+            <button
+                class="style-card"
+                data-style="emotional"
+            >
+
+                <div class="style-icon">
+                    ❤️
+                </div>
+
+                <div>
+                    <h4>Emotional</h4>
+                    <p>Heartfelt & personal</p>
+                </div>
+
+            </button>
+
+
+            <button
+                class="style-card"
+                data-style="funny"
+            >
+
+                <div class="style-icon">
+                    😂
+                </div>
+
+                <div>
+                    <h4>Funny</h4>
+                    <p>Playful & creative</p>
+                </div>
+
+            </button>
+
+
+            <button
+                class="style-card"
+                data-style="minimal"
+            >
+
+                <div class="style-icon">
+                    ✨
+                </div>
+
+                <div>
+                    <h4>Minimal</h4>
+                    <p>Simple & powerful</p>
+                </div>
+
+            </button>
+
+        </div>
+
+    </div>
+
+
+    <!-- GENERATE -->
+    <div class="generate-area">
+
+        <button
+            id="generateButton"
+            class="generate-button"
+        >
+
+            <span>
+                <i class="fa-solid fa-wand-magic-sparkles"></i>
+                Generate My Fan Signs
+            </span>
+
+        </button>
+
+        <p>
+            <i class="fa-solid fa-sparkles"></i>
+            AI will create multiple fan-placard ideas for you
+        </p>
+
+    </div>
+
+
+    <!-- GENERATED RESULTS -->
+    <section
+        id="resultsSection"
+        class="results-section hidden"
+    >
+
+        <div class="results-header">
+
+            <div>
+
+                <span class="small-title">
+                    YOUR FAN SIGNS
+                </span>
+
+                <h2>
+                    Pick your favourite
+                </h2>
+
+                <p id="resultDescription">
+                    Here are your generated fan-placard concepts.
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <div
+            id="designGrid"
+            class="design-grid"
+        ></div>
+
+
+        <div class="final-action">
+
+            <button
+                id="resetButton"
+                class="secondary-button"
+            >
+                <i class="fa-solid fa-rotate-left"></i>
+                Create Another
+            </button>
+
+            <button
+                id="downloadButton"
+                class="download-button"
+            >
+                <i class="fa-solid fa-download"></i>
+                Download Selected
+            </button>
+
+        </div>
+
+    </section>
+
+</main>
+
+
+<!-- HOW IT WORKS -->
+<section id="how" class="how-section">
+
+    <div class="section-heading centered">
+
+        <span class="small-title">
+            HOW IT WORKS
+        </span>
+
+        <h2>
+            From person to <span>placard</span>
+        </h2>
+
+    </div>
+
+
+    <div class="how-grid">
+
+        <div class="how-card">
+
+            <div class="how-number">
+                01
+            </div>
+
+            <div class="how-icon">
+                👤
+            </div>
+
+            <h3>
+                Choose a person
+            </h3>
+
+            <p>
+                Enter the player, singer, actor or celebrity
+                you want to support.
+            </p>
+
+        </div>
+
+
+        <div class="how-card">
+
+            <div class="how-number">
+                02
+            </div>
+
+            <div class="how-icon">
+                📸
+            </div>
+
+            <h3>
+                Add photos
+            </h3>
+
+            <p>
+                Upload multiple photos to make your
+                placard more personal.
+            </p>
+
+        </div>
+
+
+        <div class="how-card">
+
+            <div class="how-number">
+                03
+            </div>
+
+            <div class="how-icon">
+                ✨
+            </div>
+
+            <h3>
+                Generate
+            </h3>
+
+            <p>
+                Get different fan-sign concepts based
+                on your chosen person and style.
+            </p>
+
+        </div>
+
+
+        <div class="how-card">
+
+            <div class="how-number">
+                04
+            </div>
+
+            <div class="how-icon">
+                🏟️
+            </div>
+
+            <h3>
+                Take it with you
+            </h3>
+
+            <p>
+                Pick your favourite design, download it,
+                print it and take it to the event.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- FOOTER -->
+<footer>
+
+    <div class="footer-logo">
+        FanSign <span>AI</span>
+    </div>
+
+    <p>
+        Made for fans who have something to say.
+    </p>
+
+</footer>
+
+
+<script src="js/app.js"></script>
+
+</body>
+</html>
