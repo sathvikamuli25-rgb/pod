@@ -1,0 +1,1537 @@
+/* =====================================================
+   FANSIGN AI — WHITE FAN PLACARD DESIGN
+===================================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: "Inter", sans-serif;
+    background: #f3eee5;
+    color: #151515;
+}
+
+
+/* =====================================================
+   NAVBAR
+===================================================== */
+
+.navbar {
+    height: 78px;
+    padding: 0 7%;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    background: #111111;
+    color: white;
+
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.logo-icon {
+    width: 40px;
+    height: 40px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: #f6c744;
+    color: #111;
+
+    border-radius: 50%;
+}
+
+.logo h2 {
+    font-size: 20px;
+    font-weight: 900;
+}
+
+.logo h2 span {
+    color: #f6c744;
+}
+
+.logo p {
+    font-size: 9px;
+    color: #a9a9a9;
+}
+
+.nav-links {
+    display: flex;
+    gap: 30px;
+}
+
+.nav-links a {
+    color: #ddd;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.nav-links a:hover {
+    color: #f6c744;
+}
+
+
+/* =====================================================
+   HERO
+===================================================== */
+
+.hero {
+    min-height: 450px;
+
+    padding: 75px 8%;
+
+    display: flex;
+    align-items: center;
+
+    background:
+        linear-gradient(
+            135deg,
+            #171717,
+            #292929 55%,
+            #111111
+        );
+
+    position: relative;
+    overflow: hidden;
+}
+
+.hero::before {
+    content: "FAN";
+    position: absolute;
+
+    right: -20px;
+    bottom: -100px;
+
+    font-size: 280px;
+    font-weight: 900;
+
+    color: rgba(255,255,255,0.025);
+
+    transform: rotate(-10deg);
+}
+
+.hero-content {
+    max-width: 760px;
+    position: relative;
+    z-index: 2;
+}
+
+.badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+
+    border: 1px solid rgba(246,199,68,0.5);
+
+    color: #f6c744;
+
+    padding: 9px 15px;
+
+    border-radius: 30px;
+
+    font-size: 10px;
+    font-weight: 900;
+
+    letter-spacing: 2px;
+
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    color: white;
+
+    font-size: clamp(45px, 7vw, 78px);
+
+    line-height: 0.95;
+
+    letter-spacing: -4px;
+
+    margin-bottom: 22px;
+}
+
+.hero h1 span {
+    color: #f6c744;
+}
+
+.hero p {
+    color: #bcbcbc;
+
+    max-width: 580px;
+
+    font-size: 16px;
+
+    line-height: 1.7;
+
+    margin-bottom: 25px;
+}
+
+.hero-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.hero-tags span {
+    background: rgba(255,255,255,0.07);
+
+    border: 1px solid rgba(255,255,255,0.1);
+
+    color: #eee;
+
+    padding: 9px 13px;
+
+    border-radius: 30px;
+
+    font-size: 10px;
+
+    font-weight: 700;
+}
+
+
+/* =====================================================
+   MAIN
+===================================================== */
+
+.creator-container {
+    width: min(1050px, 91%);
+
+    margin: 75px auto;
+}
+
+
+/* =====================================================
+   HEADINGS
+===================================================== */
+
+.section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+
+    margin-bottom: 30px;
+}
+
+.small-title {
+    color: #a1780e;
+
+    font-size: 10px;
+
+    font-weight: 900;
+
+    letter-spacing: 2px;
+}
+
+.section-heading h2 {
+    font-size: 38px;
+
+    letter-spacing: -1.5px;
+
+    margin-top: 7px;
+}
+
+.section-heading h2 span {
+    color: #a1780e;
+}
+
+.section-heading p {
+    color: #777;
+
+    font-size: 13px;
+
+    margin-top: 7px;
+}
+
+.step-number {
+    color: rgba(0,0,0,0.08);
+
+    font-size: 65px;
+
+    font-weight: 900;
+}
+
+
+/* =====================================================
+   CREATOR CARD
+===================================================== */
+
+.creator-card {
+    background: #fffdf9;
+
+    border: 1px solid #ded7cd;
+
+    border-radius: 18px;
+
+    padding: 30px;
+
+    margin-bottom: 20px;
+
+    box-shadow:
+        0 10px 35px rgba(0,0,0,0.04);
+}
+
+.step-label {
+    display: flex;
+
+    align-items: center;
+
+    gap: 15px;
+
+    margin-bottom: 24px;
+}
+
+.number {
+    width: 42px;
+    height: 42px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: #111;
+
+    color: #f6c744;
+
+    border-radius: 50%;
+
+    font-size: 13px;
+
+    font-weight: 900;
+}
+
+.step-label h3 {
+    font-size: 16px;
+
+    margin-bottom: 4px;
+}
+
+.step-label p {
+    color: #818181;
+
+    font-size: 11px;
+}
+
+
+/* =====================================================
+   PERSON INPUT
+===================================================== */
+
+.input-wrapper {
+    position: relative;
+}
+
+.input-wrapper i {
+    position: absolute;
+
+    left: 18px;
+    top: 50%;
+
+    transform: translateY(-50%);
+
+    color: #8b8b8b;
+}
+
+.input-wrapper input {
+    width: 100%;
+
+    height: 58px;
+
+    border: 1.5px solid #ddd5ca;
+
+    background: #faf8f4;
+
+    border-radius: 10px;
+
+    padding: 0 20px 0 48px;
+
+    font-family: inherit;
+
+    font-size: 14px;
+
+    outline: none;
+}
+
+.input-wrapper input:focus {
+    border-color: #c49a25;
+
+    box-shadow:
+        0 0 0 4px rgba(246,199,68,0.12);
+}
+
+
+/* =====================================================
+   SUGGESTIONS
+===================================================== */
+
+.suggestions {
+    display: flex;
+
+    align-items: center;
+
+    flex-wrap: wrap;
+
+    gap: 8px;
+
+    margin-top: 13px;
+}
+
+.suggestions span {
+    color: #888;
+
+    font-size: 10px;
+}
+
+.person-suggestion {
+    border: 1px solid #ddd4c8;
+
+    background: #f7f3ec;
+
+    color: #333;
+
+    border-radius: 30px;
+
+    padding: 8px 13px;
+
+    font-family: inherit;
+
+    font-size: 10px;
+
+    font-weight: 700;
+
+    cursor: pointer;
+
+    transition: 0.2s;
+}
+
+.person-suggestion:hover {
+    border-color: #c49a25;
+
+    transform: translateY(-2px);
+}
+
+
+/* =====================================================
+   UPLOAD
+===================================================== */
+
+.upload-area {
+    padding: 42px 20px;
+
+    border: 2px dashed #d5cdc2;
+
+    border-radius: 16px;
+
+    background: #faf8f4;
+
+    text-align: center;
+
+    transition: 0.2s;
+}
+
+.upload-area.dragover {
+    border-color: #c49a25;
+
+    background: #fff8dd;
+}
+
+.upload-icon {
+    width: 58px;
+    height: 58px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    margin: 0 auto 14px;
+
+    background: #111;
+
+    color: #f6c744;
+
+    border-radius: 15px;
+
+    font-size: 22px;
+}
+
+.upload-area h3 {
+    font-size: 15px;
+
+    margin-bottom: 7px;
+}
+
+.upload-area p {
+    color: #888;
+
+    font-size: 11px;
+
+    margin-bottom: 17px;
+}
+
+.choose-button {
+    border: none;
+
+    background: #111;
+
+    color: white;
+
+    padding: 11px 18px;
+
+    border-radius: 7px;
+
+    font-family: inherit;
+
+    font-size: 11px;
+
+    font-weight: 800;
+
+    cursor: pointer;
+}
+
+.choose-button:hover {
+    background: #292929;
+}
+
+.upload-area small {
+    display: block;
+
+    color: #aaa;
+
+    font-size: 9px;
+
+    margin-top: 13px;
+}
+
+
+/* =====================================================
+   IMAGE PREVIEW
+===================================================== */
+
+.image-preview {
+    display: grid;
+
+    grid-template-columns:
+        repeat(auto-fill, minmax(125px, 1fr));
+
+    gap: 12px;
+
+    margin-top: 20px;
+}
+
+.image-item {
+    height: 145px;
+
+    position: relative;
+
+    overflow: hidden;
+
+    border-radius: 8px;
+
+    background: #ddd;
+}
+
+.image-item img {
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+}
+
+.remove-image {
+    position: absolute;
+
+    top: 7px;
+    right: 7px;
+
+    width: 27px;
+    height: 27px;
+
+    border: none;
+
+    border-radius: 50%;
+
+    background: rgba(0,0,0,0.8);
+
+    color: white;
+
+    cursor: pointer;
+}
+
+.remove-image:hover {
+    background: #d62828;
+}
+
+.image-count {
+    color: #777;
+
+    font-size: 10px;
+
+    font-weight: 700;
+
+    margin-top: 12px;
+}
+
+
+/* =====================================================
+   STYLE OPTIONS
+===================================================== */
+
+.style-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(4, 1fr);
+
+    gap: 12px;
+}
+
+.style-card {
+    border: 1.5px solid #ded6ca;
+
+    background: #faf8f4;
+
+    border-radius: 12px;
+
+    padding: 16px;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 12px;
+
+    text-align: left;
+
+    cursor: pointer;
+
+    font-family: inherit;
+
+    transition: 0.2s;
+}
+
+.style-card:hover {
+    transform: translateY(-2px);
+
+    border-color: #c49a25;
+}
+
+.style-card.active {
+    background: #fff7d8;
+
+    border-color: #c49a25;
+
+    box-shadow:
+        0 0 0 3px rgba(246,199,68,0.12);
+}
+
+.style-icon {
+    font-size: 24px;
+}
+
+.style-card h4 {
+    font-size: 11px;
+
+    margin-bottom: 3px;
+}
+
+.style-card p {
+    color: #888;
+
+    font-size: 9px;
+}
+
+
+/* =====================================================
+   GENERATE
+===================================================== */
+
+.generate-area {
+    text-align: center;
+
+    padding: 20px 0 55px;
+}
+
+.generate-button {
+    border: none;
+
+    min-width: 275px;
+
+    padding: 16px 25px;
+
+    border-radius: 9px;
+
+    background: #f4c542;
+
+    color: #111;
+
+    font-family: inherit;
+
+    font-size: 12px;
+
+    font-weight: 900;
+
+    cursor: pointer;
+
+    box-shadow:
+        0 12px 25px rgba(174,133,20,0.2);
+
+    transition: 0.2s;
+}
+
+.generate-button:hover {
+    transform: translateY(-3px);
+
+    box-shadow:
+        0 18px 35px rgba(174,133,20,0.3);
+}
+
+.generate-button:disabled {
+    opacity: 0.6;
+
+    cursor: wait;
+
+    transform: none;
+}
+
+.generate-area p {
+    margin-top: 11px;
+
+    color: #888;
+
+    font-size: 9px;
+}
+
+
+/* =====================================================
+   RESULTS
+===================================================== */
+
+.results-section {
+    border-top: 1px solid #d9d0c5;
+
+    padding-top: 50px;
+
+    margin-top: 20px;
+}
+
+.hidden {
+    display: none !important;
+}
+
+.results-header {
+    margin-bottom: 28px;
+}
+
+.results-header h2 {
+    font-size: 36px;
+
+    letter-spacing: -1px;
+
+    margin-top: 7px;
+}
+
+.results-header p {
+    color: #777;
+
+    font-size: 12px;
+
+    margin-top: 8px;
+}
+
+
+/* =====================================================
+   DESIGN GRID
+===================================================== */
+
+.design-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, 1fr);
+
+    gap: 22px;
+}
+
+
+/* =====================================================
+   FAN CARD
+===================================================== */
+
+.design-card {
+    background: white;
+
+    border: 1px solid #d8d0c6;
+
+    border-radius: 12px;
+
+    overflow: hidden;
+
+    box-shadow:
+        0 12px 35px rgba(0,0,0,0.08);
+
+    transition: 0.25s;
+}
+
+.design-card:hover {
+    transform: translateY(-7px);
+}
+
+.design-card.selected {
+    border: 3px solid #d0a72f;
+
+    transform: translateY(-6px);
+}
+
+
+/* =====================================================
+   PLACARD
+===================================================== */
+
+.design-card-inner {
+    aspect-ratio: 4 / 5;
+
+    position: relative;
+
+    overflow: hidden;
+
+    padding: 27px;
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    text-align: center;
+
+    justify-content: flex-start;
+
+    background: #fffdf8;
+
+    color: #111;
+}
+
+
+/* PAPER TEXTURE */
+
+.design-card-inner::before {
+    content: "";
+
+    position: absolute;
+
+    inset: 0;
+
+    opacity: 0.17;
+
+    background-image:
+        repeating-linear-gradient(
+            0deg,
+            transparent,
+            transparent 3px,
+            rgba(0,0,0,0.025) 4px
+        );
+
+    pointer-events: none;
+}
+
+
+/* =====================================================
+   THREE DIFFERENT WHITE DESIGNS
+===================================================== */
+
+.design-card:nth-child(1) .design-card-inner {
+    transform: rotate(0deg);
+}
+
+.design-card:nth-child(2) .design-card-inner {
+    background: #fffefb;
+}
+
+.design-card:nth-child(3) .design-card-inner {
+    background: #fdfcf8;
+}
+
+
+/* =====================================================
+   TOP LABEL
+===================================================== */
+
+.placard-small {
+    position: relative;
+    z-index: 3;
+
+    font-size: 8px;
+
+    font-weight: 900;
+
+    letter-spacing: 2px;
+
+    color: #555;
+
+    margin-bottom: 9px;
+}
+
+
+/* =====================================================
+   BIG TITLE
+===================================================== */
+
+.placard-title {
+    position: relative;
+    z-index: 3;
+
+    font-family: "Permanent Marker", cursive;
+
+    font-size: clamp(27px, 4vw, 42px);
+
+    line-height: 0.95;
+
+    text-transform: uppercase;
+
+    color: #111;
+
+    margin-bottom: 10px;
+
+    transform: rotate(-2deg);
+}
+
+.design-card:nth-child(2) .placard-title {
+    transform: rotate(2deg);
+
+    font-size: 34px;
+}
+
+.design-card:nth-child(3) .placard-title {
+    transform: rotate(-1deg);
+
+    color: #151515;
+}
+
+
+/* =====================================================
+   COLORED UNDERLINE
+===================================================== */
+
+.design-card:nth-child(1)
+.placard-title::after {
+
+    content: "";
+
+    display: block;
+
+    width: 90px;
+
+    height: 5px;
+
+    background: #e63946;
+
+    margin: 8px auto 0;
+
+    transform: rotate(-2deg);
+
+    border-radius: 50%;
+}
+
+.design-card:nth-child(2)
+.placard-title::after {
+
+    content: "";
+
+    display: block;
+
+    width: 120px;
+
+    height: 5px;
+
+    background: #f4c542;
+
+    margin: 8px auto 0;
+
+    transform: rotate(2deg);
+
+    border-radius: 50%;
+}
+
+.design-card:nth-child(3)
+.placard-title::after {
+
+    content: "";
+
+    display: block;
+
+    width: 80px;
+
+    height: 5px;
+
+    background: #e63946;
+
+    margin: 8px auto 0;
+
+    transform: rotate(-3deg);
+
+    border-radius: 50%;
+}
+
+
+/* =====================================================
+   PHOTOS
+===================================================== */
+
+.placard-images {
+    position: relative;
+
+    z-index: 2;
+
+    width: 100%;
+
+    min-height: 145px;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    gap: 7px;
+
+    margin: 5px 0 12px;
+}
+
+
+/* IMPORTANT:
+   RECTANGULAR PHOTOS
+   NO CIRCLES
+*/
+
+.placard-images img {
+    width: 105px;
+    height: 125px;
+
+    object-fit: cover;
+
+    border: 5px solid white;
+
+    border-radius: 2px;
+
+    box-shadow:
+        0 5px 14px rgba(0,0,0,0.25);
+
+    transform: rotate(-4deg);
+}
+
+.placard-images img:nth-child(2) {
+    transform: rotate(4deg);
+
+    width: 100px;
+    height: 120px;
+}
+
+.placard-images img:nth-child(3) {
+    transform: rotate(-2deg);
+
+    width: 90px;
+    height: 115px;
+}
+
+
+/* =====================================================
+   SPECIAL PHOTO ARRANGEMENT
+===================================================== */
+
+.design-card:nth-child(2)
+.placard-images img:first-child {
+    transform: rotate(-8deg) translateY(7px);
+}
+
+.design-card:nth-child(2)
+.placard-images img:nth-child(2) {
+    transform: rotate(6deg) translateY(-6px);
+}
+
+.design-card:nth-child(3)
+.placard-images img:first-child {
+    transform: rotate(3deg);
+}
+
+.design-card:nth-child(3)
+.placard-images img:nth-child(2) {
+    transform: rotate(-5deg);
+}
+
+
+/* =====================================================
+   TAGLINE
+===================================================== */
+
+.placard-tagline {
+    position: relative;
+    z-index: 3;
+
+    max-width: 250px;
+
+    color: #222;
+
+    font-size: 12px;
+
+    font-weight: 800;
+
+    line-height: 1.35;
+
+    margin-bottom: 10px;
+}
+
+.design-card:nth-child(1)
+.placard-tagline {
+    color: #222;
+}
+
+.design-card:nth-child(2)
+.placard-tagline {
+    font-family: "Permanent Marker", cursive;
+
+    font-size: 13px;
+
+    font-weight: 400;
+
+    transform: rotate(-1deg);
+}
+
+
+/* =====================================================
+   HASHTAG
+===================================================== */
+
+.placard-hashtag {
+    position: relative;
+    z-index: 3;
+
+    font-size: 9px;
+
+    font-weight: 900;
+
+    letter-spacing: 1px;
+
+    color: #555;
+
+    margin-top: auto;
+}
+
+
+/* =====================================================
+   NUMBER
+===================================================== */
+
+.placard-number {
+    position: absolute;
+
+    right: 14px;
+    top: 12px;
+
+    z-index: 2;
+
+    font-size: 48px;
+
+    font-weight: 900;
+
+    color: #e63946;
+
+    transform: rotate(8deg);
+
+    opacity: 0.9;
+}
+
+
+/* =====================================================
+   HAND-DRAWN DECORATIONS
+===================================================== */
+
+.design-card-inner::after {
+    content: "★";
+
+    position: absolute;
+
+    left: 14px;
+    bottom: 14px;
+
+    font-size: 24px;
+
+    color: #f4c542;
+
+    transform: rotate(-15deg);
+
+    z-index: 3;
+}
+
+.design-card:nth-child(2)
+.design-card-inner::after {
+    content: "♥";
+
+    color: #e63946;
+
+    font-size: 29px;
+
+    right: 15px;
+    left: auto;
+
+    top: 12px;
+    bottom: auto;
+
+    transform: rotate(12deg);
+}
+
+.design-card:nth-child(3)
+.design-card-inner::after {
+    content: "✦";
+
+    color: #111;
+
+    font-size: 28px;
+
+    right: 15px;
+    left: auto;
+
+    bottom: 12px;
+
+    transform: rotate(15deg);
+}
+
+
+/* =====================================================
+   CARD INFO
+===================================================== */
+
+.design-info {
+    padding: 14px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    gap: 10px;
+
+    background: white;
+}
+
+.design-info p {
+    color: #777;
+
+    font-size: 10px;
+}
+
+.select-design {
+    border: 1px solid #d5ccc1;
+
+    background: #f8f5ef;
+
+    color: #222;
+
+    padding: 8px 13px;
+
+    border-radius: 6px;
+
+    font-family: inherit;
+
+    font-size: 9px;
+
+    font-weight: 900;
+
+    cursor: pointer;
+}
+
+.select-design:hover {
+    background: #111;
+
+    color: white;
+}
+
+
+/* =====================================================
+   FINAL BUTTONS
+===================================================== */
+
+.final-action {
+    display: flex;
+
+    justify-content: center;
+
+    gap: 12px;
+
+    margin-top: 30px;
+}
+
+.secondary-button,
+.download-button {
+    padding: 13px 20px;
+
+    border-radius: 8px;
+
+    font-family: inherit;
+
+    font-size: 10px;
+
+    font-weight: 900;
+
+    cursor: pointer;
+}
+
+.secondary-button {
+    border: 1px solid #d5cdc2;
+
+    background: white;
+
+    color: #222;
+}
+
+.download-button {
+    border: none;
+
+    background: #111;
+
+    color: #f4c542;
+}
+
+
+/* =====================================================
+   HOW IT WORKS
+===================================================== */
+
+.how-section {
+    background: #111;
+
+    color: white;
+
+    padding: 80px 8%;
+}
+
+.centered {
+    display: block;
+
+    text-align: center;
+
+    margin-bottom: 45px;
+}
+
+.centered h2 {
+    color: white;
+}
+
+.centered h2 span {
+    color: #f4c542;
+}
+
+.how-grid {
+    max-width: 1100px;
+
+    margin: auto;
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(4, 1fr);
+
+    gap: 15px;
+}
+
+.how-card {
+    padding: 28px 20px;
+
+    background: rgba(255,255,255,0.04);
+
+    border: 1px solid rgba(255,255,255,0.08);
+
+    border-radius: 15px;
+
+    position: relative;
+}
+
+.how-number {
+    position: absolute;
+
+    top: 14px;
+    right: 14px;
+
+    color: rgba(255,255,255,0.13);
+
+    font-size: 24px;
+
+    font-weight: 900;
+}
+
+.how-icon {
+    font-size: 30px;
+
+    margin-bottom: 18px;
+}
+
+.how-card h3 {
+    font-size: 14px;
+
+    margin-bottom: 9px;
+}
+
+.how-card p {
+    color: #999;
+
+    font-size: 10px;
+
+    line-height: 1.7;
+}
+
+
+/* =====================================================
+   FOOTER
+===================================================== */
+
+footer {
+    padding: 30px 8%;
+
+    background: #080808;
+
+    text-align: center;
+
+    color: #777;
+}
+
+.footer-logo {
+    color: white;
+
+    font-size: 18px;
+
+    font-weight: 900;
+
+    margin-bottom: 7px;
+}
+
+.footer-logo span {
+    color: #f4c542;
+}
+
+footer p {
+    font-size: 9px;
+}
+
+
+/* =====================================================
+   RESPONSIVE
+===================================================== */
+
+@media (max-width: 900px) {
+
+    .style-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .design-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .how-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+
+@media (max-width: 600px) {
+
+    .navbar {
+        height: 70px;
+
+        padding: 0 5%;
+    }
+
+    .nav-links {
+        display: none;
+    }
+
+    .hero {
+        min-height: 400px;
+
+        padding: 55px 7%;
+    }
+
+    .hero h1 {
+        font-size: 46px;
+
+        letter-spacing: -2px;
+    }
+
+    .hero p {
+        font-size: 13px;
+    }
+
+    .creator-container {
+        width: 94%;
+
+        margin: 50px auto;
+    }
+
+    .section-heading h2 {
+        font-size: 29px;
+    }
+
+    .step-number {
+        font-size: 40px;
+    }
+
+    .creator-card {
+        padding: 20px;
+    }
+
+    .style-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .design-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .how-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .image-preview {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .final-action {
+        flex-direction: column;
+    }
+
+    .secondary-button,
+    .download-button {
+        width: 100%;
+    }
+
+    .placard-title {
+        font-size: 34px;
+    }
+
+    .placard-images img {
+        width: 90px;
+        height: 110px;
+    }
+
+    .placard-images img:nth-child(2) {
+        width: 85px;
+        height: 105px;
+    }
+}
